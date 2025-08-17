@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>𝙄𝙂𝙎 𝙎𝙎2</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&family=Orbitron:wght@600;800&display=swap');
+
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      color: white;
+      text-align: center;
+      background: linear-gradient(270deg, #0f2027, #203a43, #2c5364);
+      background-size: 600% 600%;
+      animation: gradientMove 15s ease infinite;
+    }
+
+    @keyframes gradientMove {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    header {
+      padding: 20px;
+    }
+
+    header a img {
+      width: 120px;
+      max-width: 40%;
+      border-radius: 50%;
+      border: 3px solid #00ffcc;
+      box-shadow: 0 0 25px #00ffcc;
+      transition: transform 0.3s ease;
+    }
+
+    header a img:hover {
+      transform: scale(1.1);
+    }
+
+    h1 {
+      font-size: 6vw;
+      margin: 15px 0;
+      font-weight: 800;
+      text-shadow: 0 0 15px #00e1ff;
+    }
+
+    h2 {
+      font-size: 4.5vw;
+      margin: 10px 0;
+      color: #ffde59;
+      text-shadow: 0 0 10px #ff9900;
+    }
+
+    .tagline {
+      font-size: 3.5vw;
+      margin-bottom: 30px;
+      font-style: italic;
+      color: #d4f1f9;
+    }
+
+    .class-of {
+      background: rgba(255, 255, 255, 0.08);
+      border-radius: 20px;
+      padding: 30px;
+      width: 85%;
+      margin: 30px auto;
+      box-shadow: 0 0 20px rgba(0,0,0,0.5);
+    }
+
+    .class-of h3 {
+      font-size: 5vw;
+      margin-bottom: 20px;
+      text-shadow: 0 0 10px #00ff99;
+    }
+
+    .class-of ul {
+      list-style: none;
+      padding: 0;
+      font-size: 4vw;
+    }
+
+    .class-of ul li {
+      margin: 8px 0;
+      transition: transform 0.3s;
+    }
+
+    .class-of ul li:hover {
+      transform: scale(1.1);
+      color: #00ffcc;
+    }
+
+    .aura {
+      font-family: 'Orbitron', sans-serif;
+      font-size: 7vw;
+      font-weight: 800;
+      color: #ff007f;
+      text-shadow: 0 0 25px #ff007f, 0 0 50px #ff66b2;
+      margin: 40px 0 20px 0;
+    }
+
+    footer {
+      margin-top: 40px;
+      padding: 20px;
+      background: rgba(0, 0, 0, 0.4);
+      font-size: 3.5vw;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    /* Make text smaller on large screens */
+    @media (min-width: 768px) {
+      h1 { font-size: 45px; }
+      h2 { font-size: 28px; }
+      .tagline { font-size: 20px; }
+      .class-of h3 { font-size: 26px; }
+      .class-of ul { font-size: 20px; }
+      .aura { font-size: 40px; }
+      footer { font-size: 18px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <!-- Make logo clickable -->
+    <a href="https://example.com" target="_blank">
+      <img src="https://files.catbox.moe/ancr60.jpeg" alt="IGS Logo">
+    </a>
+    <h1>𝙄𝙂𝙎 𝙎𝙎2</h1>
+    <h2>IGHILE GROUP OF SCHOOLS SS2 </h2>
+    <p class="tagline">We are different talents all in one class</p>
+  </header>
+
+  <section class="class-of">
+    <h3>CLASS OF:</h3>
+    <ul>
+      <li>Musicians 🎶</li>
+      <li>Coders / Developers 👨‍💻</li>
+      <li>Lawyers ⚖️</li>
+      <li>Doctors 🩺</li>
+      <li>Surgeons 🔪</li>
+      <li>Aeronautic Engineers ✈️</li>
+      <li>And More Talents 🚀</li>
+    </ul>
+  </section>
+
+  <div class="aura">WE ARE AURA</div>
+
+  <footer>
+    SS2 SQUAD - THIS IS OUR OFFICIAL WEBSITE
+  </footer>
+</body>
+</html>
